@@ -12,11 +12,6 @@ It carries a single, deliberately simplified cryptographic accelerator through
 the complete life cycle of an AI-assisted hardware attack **and its defense**,
 entirely on real hardware (Digilent PYNQ-Z1 / Xilinx Zynq-7020).
 
-> ⚠️ **Responsible use.** This code was produced for a *sanctioned* security
-> research competition, whose rules require the Trojan to be AI-authored and
-> documented. It is published for education and reproducible research. Do not
-> deploy hardware Trojans or key-recovery techniques against systems you do not
-> own or are not authorized to test.
 
 ---
 
