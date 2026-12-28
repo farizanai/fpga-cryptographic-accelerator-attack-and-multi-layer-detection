@@ -73,7 +73,7 @@ mid-term/        32-bit cipher (iCE40 target), the core attack + detection kit
   pynq/           PYNQ-Z1 AXI port + detection tooling (see below)
   docs/           reverse-engineering + AI methodology write-ups
 finals/           Ascon-128 accelerator (CSAW finals)
-presentation/     slide decks (.pptm / .pptx)
+presentation/     Final_Presentation_with_results.pptm
 docs/             project description + figures
 ```
 
