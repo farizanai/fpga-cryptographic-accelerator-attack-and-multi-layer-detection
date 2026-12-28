@@ -6,8 +6,7 @@
 
 **AI-assisted reverse engineering, hardware-Trojan insertion, and black-box / side-channel detection on an FPGA cryptographic accelerator.**
 
-This repository accompanies the CSAW AI Hardware Attack Challenge work and the
-IEEE HOST-style paper *"From Bitstream to Backdoor"* (`paper/host_paper.pdf`).
+This repository accompanies the project done in the Security in Cyber Systems course at UTEP.
 It carries a single, deliberately simplified cryptographic accelerator through
 the complete life cycle of an AI-assisted hardware attack **and its defense**,
 entirely on real hardware (Digilent PYNQ-Z1 / Xilinx Zynq-7020).
@@ -15,7 +14,7 @@ entirely on real hardware (Digilent PYNQ-Z1 / Xilinx Zynq-7020).
 
 ---
 
-## The story in one picture
+## The work flow
 
 ```
  bitstream ──▶ netlist recovery ──▶ cycle-accurate oracle
@@ -66,8 +65,7 @@ side-channel layer. See the paper for the XADC side-channel pilot.
 ## Repository layout
 
 ```
-paper/            IEEE HOST-style paper (LaTeX source + PDF)
-qualifier/        32-bit cipher (iCE40 target), the core attack + detection kit
+mid-term/        32-bit cipher (iCE40 target), the core attack + detection kit
   rtl/            recovered cipher, Trojan variants, AXI wrapper
   model/          recovered lane tables (hex) + reference models
   tools/          key recovery, Trojan insertion, verification, area report
@@ -95,17 +93,14 @@ docs/             project description + figures
 
 **Reverse engineering & key recovery (no hardware needed):**
 ```bash
-cd qualifier && make            # or: python tools/recover.py
+cd mid-term && make            # or: python tools/recover.py
 ```
 
-**On the PYNQ-Z1 board** — see `qualifier/pynq/README_QUALIFIER_PYNQ.md` (build
+**On the PYNQ-Z1 board** — see `mid-term/pynq/README_QUALIFIER_PYNQ.md` (build
 bitstreams in Vivado, run the driver/detector in Jupyter) and
-`qualifier/pynq/README_DETECTION.md` (the detection experiments).
+`mid-term/pynq/README_DETECTION.md` (the detection experiments).
 
-**Build the paper:**
-```bash
-cd paper && pdflatex host_paper.tex && pdflatex host_paper.tex
-```
+
 
 ## Platforms
 - **Target:** Lattice iCE40 bitstream, SPI interface (reverse-engineered).
