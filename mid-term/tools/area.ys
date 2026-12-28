@@ -1,0 +1,9 @@
+read_verilog crypto_ip.v
+hierarchy -top crypto_ip
+synth_ice40 -top crypto_ip
+tee -o /tmp/stat_golden.txt stat
+design -reset
+read_verilog crypto_ip_trojan_ast.v
+hierarchy -top crypto_ip_trojan_ast
+synth_ice40 -top crypto_ip_trojan_ast
+tee -o /tmp/stat_trojan.txt stat

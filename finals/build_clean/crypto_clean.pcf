@@ -1,0 +1,12 @@
+set_io ICE_CLK 37
+set_io SPI_SCK 28
+set_io SPI_CS_N 31
+set_io SPI_MOSI 26
+set_io SPI_MISO 32
+set_io BUSY 23
+set_io PERIPH_SDA 4
+set_io PERIPH_SCL 3
+set_io ICE_LED 38
+set_io RGB_R 41
+set_io RGB_G 40
+set_io RGB_B 39

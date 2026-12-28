@@ -1,0 +1,15 @@
+iCE40 (UP5K) synthesis resource comparison  -- yosys synth_ice40
+================================================================
+resource          golden  trojan   delta
+SB_LUT4              107     120     +13
+SB_DFFESR             36      36      +0
+SB_DFFSR               1       1      +0
+SB_CARRY               1       1      +0
+SB_RAM40_4K            8       8      +0
+cells                153     166     +13
+
+Trojan overhead: +13 LUT4, +0 flip-flops, +0 BRAM.
+On an iCE40 UP5K (5280 LUT4): +13 LUTs = 0.25% of the fabric.
+The added logic is exactly the 32-bit trigger comparator (sr==MAGIC)
+plus the result-path payload mux; no sequential state is added, so
+timing and BUSY/ICE_LED behaviour are unchanged.
