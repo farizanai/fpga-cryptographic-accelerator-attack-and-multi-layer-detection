@@ -1,4 +1,4 @@
-# A Simplified Cryptographic Acceleration on FPGA: Attack and Detection
+# A Simplified Cryptographic Accelerator on FPGA: Attack and Detection
 
 <p align="center">
   <img src="docs/overview.gif" width="100%" alt="Overview: Bitstream to Reverse Engineer to Recover Key to AI Trojan to Detect">
