@@ -24,7 +24,7 @@ entirely on real hardware (Digilent PYNQ-Z1 / Xilinx Zynq-7020).
  recover 32-bit key  ◀── GF(2) linear solve ── full cipher tables
       │
       ▼
- AI-authored Trojan (leaks key on a rare trigger)
+ AI-generated Trojan (leaks key on a rare trigger)
       │
       ▼
  Detection:  output-based known-answer monitor  +  on-chip XADC side-channel ML
